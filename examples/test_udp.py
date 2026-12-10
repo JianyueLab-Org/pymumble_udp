@@ -25,9 +25,9 @@ from pymumble_py3.errors import ConnectionRejectedError, UnknownChannelError
 
 
 # Fill in these values before running the example.
-SERVER = "audio.ceruleanavi.net"
+SERVER = "your.mumble.server"
 PORT = 64738
-USERNAME = "1005"
+USERNAME = "your-cid"
 PASSWORD = "your-password"
 CHANNEL = "UDP Test"
 
